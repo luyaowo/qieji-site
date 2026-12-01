@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4eb">
+  <meta name="description" content="且记是一张放在 Mac 桌边的任务纸。记下今天要做的、最近惦念的，还有留待以后慢慢实现的。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="且记 · 一张放在 Mac 桌边的任务纸">
+  <meta property="og:description" content="点开屏幕边缘，记下一件事。给今天、最近和长远各留一点位置。">
+  <link rel="icon" href="assets/qieji.png" type="image/png">
+  <link rel="preload" href="assets/zhuque-site.woff2?v=2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+  <title>且记 · 一张放在 Mac 桌边的任务纸</title>
+</head>
+<body>
+  <a href="#main" class="skip">跳到主要内容</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="#" aria-label="且记首页">
+        <img src="assets/qieji.png" alt="" width="32" height="32">
+        <span>且记</span>
+      </a>
+      <nav aria-label="网站导航">
+        <a href="#demo">操作演示</a>
+        <a href="#features">功能</a>
+        <a href="#reminders">提醒</a>
+        <a href="#paper">纸面</a>
+        <a class="nav-download" href="#download">下载 <span aria-hidden="true">↓</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 class="hero-brand" id="hero-title">
+          <img src="assets/qieji.png" alt="" width="72" height="72">
+          <span>且记</span>
+        </h1>
+        <p class="hero-tagline">一张放在桌边的任务纸</p>
+        <p class="hero-description">点开 Mac 屏幕边缘，随手记下今天、最近和长远的事。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://github.com/luyaowo/qieji/releases/download/v0.2.6/qieji-0.2.6-build28-arm64.dmg">
+            <span class="download-icon" aria-hidden="true">↓</span> 下载 macOS 版
+          </a>
+          <a class="text-link" href="#demo"><span class="play-mini" aria-hidden="true"></span> 看操作演示</a>
+        </div>
+        <p class="requirements">Apple 芯片 · macOS 14 及以上 · 0.2.6 测试版</p>
+      </div>
+
+      <figure class="hero-figure" aria-label="且记的完整窗口与收起状态">
+        <div class="hero-showcase">
+          <div class="hero-window">
+            <img src="assets/hero-expanded.png" alt="展开后的且记完整窗口" width="1020" height="1384" fetchpriority="high">
+          </div>
+          <img class="hero-edge" src="assets/hero-collapsed.png" alt="收起后贴在屏幕右边缘的且记纸边" width="106" height="376">
+        </div>
+        <figcaption>完整窗口与桌边收起状态</figcaption>
+      </figure>
+    </section>
+
+    <section id="demo" class="demo-section" aria-labelledby="demo-title">
+      <div class="shell demo-layout">
+        <div class="demo-copy">
+          <h2 id="demo-title">点开就写，<br>写完收回桌边。</h2>
+          <p>有了念头，就点开桌边的小窗口。想集中整理时，切到完整窗口。</p>
+          <p class="demo-time"><span class="play-mini" aria-hidden="true"></span> 22 秒操作演示</p>
+        </div>
+        <div class="video-wrap" data-video>
+          <video controls playsinline preload="none" poster="assets/demo-poster.jpg" width="2880" height="1860" aria-label="且记操作演示：展开侧边，记录任务，完成勾选，打印任务纸，然后收回桌边">
+            <source src="assets/qieji-demo.mp4" type="video/mp4">
+            <p>浏览器无法播放时，可以<a href="assets/qieji-demo.mp4">打开 MP4 视频</a>。</p>
+          </video>
+          <button class="video-play" type="button" aria-label="播放 22 秒操作演示"><span class="play-mini" aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="list" class="list-section shell" aria-labelledby="list-title">
+      <div class="list-heading">
+        <h2 id="list-title">每件事，都有地方放。</h2>
+        <p>今天、最近、长远都由你安排。日期变了，没做完的事仍留在原来的分组。</p>
+      </div>
+      <div class="paper-groups">
+        <div class="paper-group">
+          <h3>今天</h3>
+          <p>眼下就想办的事。</p>
+          <div class="group-example"><span class="sample-box" aria-hidden="true"></span> 给阳台的绿植浇水</div>
+        </div>
+        <div class="paper-group">
+          <h3>最近</h3>
+          <p>这阵子惦记，等有空再做。</p>
+          <div class="group-example"><span class="sample-box" aria-hidden="true"></span> 挑几张照片打印</div>
+        </div>
+        <div class="paper-group">
+          <h3>长远</h3>
+          <p>还没定下日子，也想先记下来。</p>
+          <div class="group-example"><span class="sample-box" aria-hidden="true"></span> 找个周末去海边走走</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="feature-section shell" aria-labelledby="feature-title">
+      <h2 id="feature-title">同一张清单，两种使用形态</h2>
+
+      <div class="feature-flow">
+        <figure class="feature-panel feature-panel-edge">
+          <figcaption>
+            <h3>收起纸边</h3>
+            <p>贴住屏幕边缘，抬眼可见</p>
+          </figcaption>
+          <div class="feature-image">
+            <img src="assets/edge-desktop.png" alt="收起后停在屏幕右边缘的且记纸边" width="380" height="880" loading="lazy">
+          </div>
+        </figure>
+
+        <div class="feature-transition" aria-hidden="true">
+          <span>⇄</span>
+          <small>点击展开</small>
+        </div>
+
+        <figure class="feature-panel">
+          <figcaption>
+            <h3>侧边展开</h3>
+            <p>快速查看，随手记下一件事</p>
+          </figcaption>
+          <div class="feature-image">
+            <img src="assets/side-panel.png" alt="且记侧边窗口，底部是待办录入框" width="860" height="1440" loading="lazy">
+          </div>
+        </figure>
+
+        <div class="feature-transition" aria-hidden="true">
+          <span>⇄</span>
+          <small>切换窗口</small>
+        </div>
+
+        <figure class="feature-panel">
+          <figcaption>
+            <h3>完整窗口</h3>
+            <p>集中编辑，整理整张清单</p>
+          </figcaption>
+          <div class="feature-image">
+            <img src="assets/full-window.png" alt="且记完整窗口，显示今天、最近和长远三组待办" width="1360" height="1880" loading="lazy">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="reminders" class="reminder-section" aria-labelledby="reminder-title">
+      <div class="shell reminder-layout">
+        <div class="reminder-copy">
+          <h2 id="reminder-title">提醒自己，别忘了</h2>
+          <p>在待办那一行设个时间，且记会用 macOS 通知提醒你。可以只提醒一次，也可以每天、工作日或每周提醒。任务勾选完成后，提醒就会停止。</p>
+        </div>
+        <figure class="reminder-preview">
+          <div class="reminder-shot">
+            <img src="assets/reminder-settings.png" alt="且记待办行内的提醒设置，可选不重复、每天、工作日或每周" width="860" height="930" loading="lazy">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="paper" class="paper-design" aria-labelledby="paper-title">
+      <div class="shell">
+        <h2 id="paper-title">把屏幕做成一张纸</h2>
+        <div class="paper-design-layout">
+          <div class="screen-paper">
+            <h3>屏幕上的纸</h3>
+            <figure class="paper-specimen">
+              <img src="assets/zhuque-specimen.png" alt="朱雀仿宋字样，左边为永字，右边为且记的分组标题和字样" width="2400" height="1350" loading="lazy">
+            </figure>
+            <ul class="paper-palette" aria-label="且记清单的颜色">
+              <li><span style="--swatch:#f5f4ed"></span>暖纸面</li>
+              <li><span style="--swatch:#181817"></span>深墨正文</li>
+              <li><span style="--swatch:#1b365d"></span>墨蓝勾选</li>
+              <li><span style="--swatch:#e2e4d8"></span>单行细线</li>
+            </ul>
+            <div class="paper-line" aria-label="已完成任务样式示例">
+              <span class="paper-check" aria-hidden="true">✓</span>
+              <s>给阳台的绿植浇水</s>
+            </div>
+          </div>
+
+          <figure class="print-preview">
+            <figcaption>
+              <h3>从屏幕到纸面</h3>
+              <p>且记实际导出的 A4 清单 · 示例任务</p>
+            </figcaption>
+            <div class="print-stage">
+              <a class="print-sheet" href="assets/print-a4.png" aria-label="放大查看 A4 清单">
+                <img src="assets/print-a4.png" alt="一整张白色 A4 任务纸，保留今天、最近和长远的分组、手写勾选框与横线" width="1653" height="2339" loading="lazy">
+              </a>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="download-section shell" aria-labelledby="download-title">
+      <img src="assets/qieji.png" alt="" width="80" height="80" loading="lazy">
+      <h2 id="download-title">在桌边留一张纸。</h2>
+      <p>适用于 Apple 芯片 Mac，macOS 14 及以上。当前提供 0.2.6 测试版。</p>
+      <div class="download-actions">
+        <a class="button primary" href="https://github.com/luyaowo/qieji/releases/download/v0.2.6/qieji-0.2.6-build28-arm64.dmg"><span class="download-icon" aria-hidden="true">↓</span> 下载 macOS 版</a>
+        <a class="button secondary" href="https://github.com/luyaowo/qieji">查看 GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#" aria-label="且记，回到顶部"><img src="assets/qieji.png" alt="" width="28" height="28" loading="lazy"><span>且记</span></a>
+      <div class="footer-links">
+        <a href="https://github.com/luyaowo/qieji/releases/tag/v0.2.6">安装说明</a>
+        <a href="https://github.com/luyaowo/qieji/issues">问题反馈</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
